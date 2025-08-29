@@ -1,0 +1,162 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    background-color:rgb(183, 183, 183);
+    height: 70px;
+    align-items: center;
+}
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+.nav-content{
+    display: flex;
+    gap: 20px;
+}
+.nav-content li{
+    list-style: none;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.nav-content li:hover{
+    text-decoration: 3px underline red;
+}
+.background{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(203, 239, 149);
+}
+.backgroundred{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(239, 170, 149);
+}
+.card{
+    min-height: 200px;
+    min-width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: -4px 10px 10px rgba(0,0,0,0.08),-2px 10px 10px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    gap: 10px;
+}
+.redcard{
+    min-height: 200px;
+    min-width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: -4px 10px 10px rgba(0,0,0,0.08),-2px 10px 10px rgba(0,0,0,0.08);
+    border-radius: 10px;
+    gap: 10px;
+}
+.card h1{
+    color: greenyellow;
+}
+.redcard h1{
+    color: tomato;
+}
+.card input{
+    height: 40px;
+    width: 250px;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding: 10px;
+    border-style: none;
+    background-color: rgba(0,0,0,0.08);
+    border-radius: 10px;
+    outline-color: transparent;
+}
+.redcard input{
+    height: 40px;
+    width: 250px;
+    font-size: 20px;
+    font-family: sans-serif;
+    padding: 10px;
+    border-style: none;
+    background-color: rgba(0,0,0,0.08);
+    border-radius: 10px;
+    outline-color: transparent;
+}
+.card p{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.redcard p{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+button{
+    height: 40px;
+    width: 70px;
+}
+.redbtn:hover{
+    background-color: greenyellow;
+    color: #fff;
+}
+.btn:hover{
+    background-color: tomato;
+    color: #fff;
+}
+.strong{
+    color: green;
+    font-family: sans-serif;
+}
+.medium{
+    color: orange;
+    font-family: sans-serif;
+}
+.weak{
+    color: tomato;
+    font-family: sans-serif;
+}
+
+
+.taskContainer{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.task{
+    padding: 20px;
+    width:350px;
+    height: 250px;
+    border-radius: 10px;
+    box-shadow: -4px 10px 10px rgba(0,0,0,0.08),-2px 10px 10px rgba(0,0,0,0.08);
+
+}
+.task span{
+    color: tomato;
+}
+.backBackground{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
